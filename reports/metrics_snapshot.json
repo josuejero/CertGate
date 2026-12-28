@@ -1,8 +1,8 @@
 {
   "project": "CertGate",
-  "generated_at": "2026-12-27T15:04:39.847950+00:00",
+  "generated_at": "2026-12-28T18:34:08.157389+00:00",
   "commit_sha": "513babf8cbe1d75e1e5011dda2ffedd47a8ab3d1",
-  "run_id": "52127140756",
+  "run_id": "52359092181",
   "data_quality": {
     "tables_validated": 5,
     "table_counts": {
@@ -43,7 +43,7 @@
       "failures": 0,
       "errors": 0,
       "skipped": 0,
-      "time_seconds": 7.659
+      "time_seconds": 8.781
     },
     "coverage": {
       "line_coverage_percent": 89.72,
