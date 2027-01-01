@@ -2,7 +2,7 @@
 
 | Metric | Value |
 |---|---:|
-| Generated at | 2026-12-31T15:59:50.673379+00:00 |
+| Generated at | 2027-01-01T16:22:35.681210+00:00 |
 | Release status | Ready |
 | CRM tables validated | 5 |
 | Clean-bundle records scanned | 28 |
@@ -25,7 +25,7 @@
 | PyTest failures | 0 |
 | PyTest errors | 0 |
 | PyTest skipped | 0 |
-| Test duration seconds | 10.697 |
+| Test duration seconds | 10.622 |
 | Line coverage | 89.72% |
 | Branch coverage | 71.35% |
 
